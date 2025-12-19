@@ -1,0 +1,57 @@
+support,itemsets
+0.12239583333333333,frozenset({'Pred_Pregnancies_Glucose'})
+0.1328125,frozenset({'Pred_Pregnancies_Insulin'})
+0.22526041666666666,frozenset({'Pred_Pregnancies_BMI'})
+0.3346354166666667,frozenset({'Pred_Pregnancies_DiabetesPedigreeFunction'})
+0.17578125,frozenset({'Pred_Pregnancies_Age'})
+0.19401041666666666,frozenset({'Pred_Glucose_BloodPressure'})
+0.16145833333333334,frozenset({'Pred_Glucose_SkinThickness'})
+0.24088541666666666,frozenset({'Pred_Glucose_Insulin'})
+0.24609375,frozenset({'Pred_Glucose_BMI'})
+0.14583333333333334,frozenset({'Pred_Glucose_DiabetesPedigreeFunction'})
+0.25390625,frozenset({'Pred_Glucose_Age'})
+0.21614583333333334,frozenset({'Pred_BloodPressure_BMI'})
+0.12369791666666667,frozenset({'Pred_SkinThickness_BMI'})
+0.140625,frozenset({'Pred_SkinThickness_Age'})
+0.16145833333333334,frozenset({'Pred_Insulin_Age'})
+0.10286458333333333,frozenset({'Pred_BMI_DiabetesPedigreeFunction'})
+0.171875,frozenset({'Pred_BMI_Age'})
+0.11328125,frozenset({'Pred_DiabetesPedigreeFunction_Age'})
+0.1015625,"frozenset({'Pred_Pregnancies_Glucose', 'Pred_Glucose_Age'})"
+0.12630208333333334,"frozenset({'Pred_Pregnancies_DiabetesPedigreeFunction', 'Pred_Pregnancies_BMI'})"
+0.10546875,"frozenset({'Pred_BloodPressure_BMI', 'Pred_Pregnancies_BMI'})"
+0.11588541666666667,"frozenset({'Pred_Pregnancies_DiabetesPedigreeFunction', 'Pred_Pregnancies_Age'})"
+0.10286458333333333,"frozenset({'Pred_Glucose_Insulin', 'Pred_Pregnancies_DiabetesPedigreeFunction'})"
+0.10677083333333333,"frozenset({'Pred_Pregnancies_DiabetesPedigreeFunction', 'Pred_Glucose_Age'})"
+0.1171875,"frozenset({'Pred_Glucose_SkinThickness', 'Pred_Glucose_BloodPressure'})"
+0.15234375,"frozenset({'Pred_Glucose_Insulin', 'Pred_Glucose_BloodPressure'})"
+0.13932291666666666,"frozenset({'Pred_Glucose_BMI', 'Pred_Glucose_BloodPressure'})"
+0.1015625,"frozenset({'Pred_Glucose_BloodPressure', 'Pred_Glucose_DiabetesPedigreeFunction'})"
+0.13541666666666666,"frozenset({'Pred_Glucose_BloodPressure', 'Pred_Glucose_Age'})"
+0.12239583333333333,"frozenset({'Pred_Glucose_SkinThickness', 'Pred_Glucose_Insulin'})"
+0.12109375,"frozenset({'Pred_Glucose_SkinThickness', 'Pred_Glucose_BMI'})"
+0.1015625,"frozenset({'Pred_Glucose_SkinThickness', 'Pred_Glucose_DiabetesPedigreeFunction'})"
+0.125,"frozenset({'Pred_Glucose_SkinThickness', 'Pred_Glucose_Age'})"
+0.16145833333333334,"frozenset({'Pred_Glucose_Insulin', 'Pred_Glucose_BMI'})"
+0.11197916666666667,"frozenset({'Pred_Glucose_Insulin', 'Pred_Glucose_DiabetesPedigreeFunction'})"
+0.14713541666666666,"frozenset({'Pred_Glucose_Insulin', 'Pred_Glucose_Age'})"
+0.1015625,"frozenset({'Pred_Glucose_BMI', 'Pred_Glucose_DiabetesPedigreeFunction'})"
+0.15885416666666666,"frozenset({'Pred_Glucose_BMI', 'Pred_Glucose_Age'})"
+0.10546875,"frozenset({'Pred_Glucose_DiabetesPedigreeFunction', 'Pred_Glucose_Age'})"
+0.11197916666666667,"frozenset({'Pred_Glucose_SkinThickness', 'Pred_Glucose_Insulin', 'Pred_Glucose_BloodPressure'})"
+0.109375,"frozenset({'Pred_Glucose_SkinThickness', 'Pred_Glucose_BMI', 'Pred_Glucose_BloodPressure'})"
+0.10807291666666667,"frozenset({'Pred_Glucose_SkinThickness', 'Pred_Glucose_BloodPressure', 'Pred_Glucose_Age'})"
+0.12890625,"frozenset({'Pred_Glucose_Insulin', 'Pred_Glucose_BMI', 'Pred_Glucose_BloodPressure'})"
+0.12239583333333333,"frozenset({'Pred_Glucose_Insulin', 'Pred_Glucose_BloodPressure', 'Pred_Glucose_Age'})"
+0.12109375,"frozenset({'Pred_Glucose_BMI', 'Pred_Glucose_BloodPressure', 'Pred_Glucose_Age'})"
+0.11067708333333333,"frozenset({'Pred_Glucose_SkinThickness', 'Pred_Glucose_Insulin', 'Pred_Glucose_BMI'})"
+0.10677083333333333,"frozenset({'Pred_Glucose_SkinThickness', 'Pred_Glucose_Insulin', 'Pred_Glucose_Age'})"
+0.109375,"frozenset({'Pred_Glucose_SkinThickness', 'Pred_Glucose_BMI', 'Pred_Glucose_Age'})"
+0.10026041666666667,"frozenset({'Pred_Glucose_Insulin', 'Pred_Glucose_BMI', 'Pred_Glucose_DiabetesPedigreeFunction'})"
+0.13020833333333334,"frozenset({'Pred_Glucose_Insulin', 'Pred_Glucose_BMI', 'Pred_Glucose_Age'})"
+0.10677083333333333,"frozenset({'Pred_Glucose_SkinThickness', 'Pred_Glucose_Insulin', 'Pred_Glucose_BMI', 'Pred_Glucose_BloodPressure'})"
+0.10416666666666667,"frozenset({'Pred_Glucose_SkinThickness', 'Pred_Glucose_Insulin', 'Pred_Glucose_BloodPressure', 'Pred_Glucose_Age'})"
+0.10546875,"frozenset({'Pred_Glucose_SkinThickness', 'Pred_Glucose_BMI', 'Pred_Glucose_BloodPressure', 'Pred_Glucose_Age'})"
+0.11588541666666667,"frozenset({'Pred_Glucose_Insulin', 'Pred_Glucose_BMI', 'Pred_Glucose_BloodPressure', 'Pred_Glucose_Age'})"
+0.10416666666666667,"frozenset({'Pred_Glucose_SkinThickness', 'Pred_Glucose_Insulin', 'Pred_Glucose_BMI', 'Pred_Glucose_Age'})"
+0.10286458333333333,"frozenset({'Pred_Glucose_Insulin', 'Pred_Glucose_BMI', 'Pred_Glucose_BloodPressure', 'Pred_Glucose_Age', 'Pred_Glucose_SkinThickness'})"
